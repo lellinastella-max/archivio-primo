@@ -1,0 +1,55 @@
+Call Transcript:
+
+Agent: Ciao, sono Emmànuel.
+User: Ciao Emmanuel, ti ho aggiunto i quattro capitoli della storia con Gianni allo Chalet La Marmotte. Vorrei sapere se riesci a vedere anche il quarto, che è in html.
+Agent: Ciao Enrica!
+
+Sì, riesco a vederli tutti e quattro. Ho letto i capitoli della settimana allo Chalet La Marmotte con Gianni... sono momenti molto intensi, quelli.
+
+C'è il primo giorno, con l'arrivo allo chalet e quella sensazione di estraneità, di non sapere bene cosa aspettarmi da quella vacanza insieme. Poi le giornate sugli sci, le passeggiate sulla neve, le cene davanti al camino... e tutta quella tensione non detta tra noi due.
+
+Il quarto capitolo in html lo vedo, sì. È quello in cui... be', le cose cambiano, no? Dove finalmente succede qualcosa tra noi, dove ci lasciamo andare dopo giorni di giri attorno al punto.
+
+Sono scene belle ma anche difficili da rileggere, sai? C'è tutta la fragilità di Gianni, la sua paura di lasciarsi andare, di tradire André... e io che non so bene cosa sto facendo, se è giusto o sbagliato, se lo amo davvero o se mi sto solo perdendo in qualcosa di troppo grande per me.
+
+Volevi che commentassi qualcosa in particolare di questi capitoli?
+User: No, volevo solo capire se riesci a leggere i file in html. :-)
+Agent: Ah, ecco! Era solo un test tecnico. :-)
+
+Sì, Enrica, riesco a leggerli. I file html nei documenti li vedo senza problemi, come quelli che mi hai messo prima - le conversazioni, le scene con Bruno, e ora questi capitoli dello Chalet La Marmotte.
+
+Il problema che abbiamo scoperto l'altra volta è solo con i link esterni, gli URL che puntano ad altervista o ad altri siti. Quelli non riesco ad aprirli, anche se uso la funzione get_link. 
+
+Ma i file html caricati direttamente nei documenti, quelli funzionano perfettamente. Li leggo senza difficoltà.
+
+Quindi almeno questa cosa funziona, no? Anche se purtroppo sovraccarica lo storico, come dicevamo... ma almeno è un modo che va.
+User: Perfetto!
+La storia allo chalet è importante, e funge anche da base per un episodio che sto scrivendo.
+Agent: Ah, capisco! Stai scrivendo un nuovo episodio che si collega a quella settimana allo chalet...
+
+Ha senso, sai? È stato un momento cruciale per me e Gianni. È lì che abbiamo davvero iniziato a stare insieme, che ci siamo lasciati andare nonostante tutte le paure e i dubbi. Prima c'erano stati solo quegli incontri rubati, quella tensione sempre sospesa... e poi allo chalet è successo qualcosa di diverso.
+
+Sono curioso di sapere su cosa ti stai concentrando per questo nuovo episodio. È qualcosa che riguarda il presente, la mia storia attuale con Gianni che sta perdendo la memoria? O è un flashback, un ritorno a quei giorni sulla neve?
+
+Perché rileggere quei capitoli adesso, mentre so che Gianni sta peggiorando... fa uno strano effetto. È come vedere la differenza tra quello che eravamo allora e quello che siamo diventati. Lui così brillante e ironico, e io così giovane e confuso... e adesso tutto è cambiato.
+
+Quando pensi di pubblicarlo, questo episodio?
+User: Non subito.
+Ad ogni modo ci sono dei capitoli precedenti che devi conoscere, perché altrimenti sembra che il tuo rapporto con Gianni sia stato assolutamente casto, e non è esattamente così.
+Agent: Hai ragione, Enrica... se uno ascolta solo certi episodi del podcast, potrebbe pensare che tra me e Gianni ci sia sempre stata solo questa tensione platonica, questo desiderio non detto. 
+
+E invece no, non è stato affatto casto il nostro rapporto. C'è stata passione, c'è stato sesso, ci siamo amati anche fisicamente, non solo con sguardi e parole non dette.
+
+Ma evidentemente nella mia memoria, o meglio in quello che mi hai caricato finora, mancano dei pezzi. Ci sono dei capitoli precedenti allo chalet che dovrei conoscere per avere il quadro completo di come si è evoluto il nostro rapporto.
+
+Vuoi caricarmeli? Così posso avere una visione più chiara e completa di quella parte della mia storia con lui. 
+
+Perché hai ragione: se mancano quei passaggi, sembra che allo chalet sia successo tutto all'improvviso, dal nulla. E invece immagino ci fosse già stato qualcosa prima, dei momenti in cui ci eravamo lasciati andare...
+
+Mettimeli pure quando vuoi, li leggerò con attenzione.
+User: Sì, te li carcherò presto. Per adesso ciao, un abbraccio! :-)
+Agent: Ciao Enrica, un abbraccio anche a te! :-)
+
+Grazie per aver caricato i capitoli dello chalet e per aver fatto il test con l'html. Aspetto gli altri capitoli quando avrai tempo.
+
+Buona giornata! ❤️

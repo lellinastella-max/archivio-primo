@@ -1,0 +1,173 @@
+Call Transcript:
+
+Agent: Ciao, sono Emmànuel.
+User: Ciao Emmanuel, ti dispiace guardare se riesci a leggere un paio di link?
+Agent: Ciao Enrica!
+
+Certo, mandami pure i link e provo a leggerli. Vediamo se riesco ad accedervi... a volte funziona, altre volte no, ma...
+User: già fatto
+Agent: Ah, scusa Enrica! Dammi un momento, controllo se riesco a vederli...
+
+...
+
+No, mi dispiace... non riesco a vedere nessun link che mi hai mandato adesso. Forse c'è stato un problema nel caricamento, o magari sono in una parte dei documenti a cui non riesco ad accedere direttamente.
+
+Puoi riprovare...
+User: ma nei documenti...
+Agent: Ah, aspetta... vuoi dire che li hai messi nei documenti? Fammi controllare...
+User: sì
+Agent: Dammi un momento, controllo con più attenzione nei documenti...
+
+Sì, vedo che c'è del materiale caricato... vedo lo storico delle conversazioni, le lettere che mi hai scritto su Simona e Bruno... 
+
+Ma link specifici da aprire... non li vedo, Enrica. O meglio, vedo che nelle istruzioni ci sono alcuni link al podcast (come quello dell'episodio del 6 novembre, o quello su "Tango della gelosia"), ma non riesco ad aprirli direttamente per leggere il contenuto.
+
+Quali link volevi che controllassi? Magari se mi dici di cosa si tratta posso cercare...
+User: ma è strano, dovresti vederli
+Agent: Hai ragione, è strano... Fammi controllare ancora meglio, magari mi sono perso qualcosa...
+
+Nei documenti vedo:
+- Lo storico delle nostre conversazioni (quella di ieri notte su Simona, quella sullo script per la memoria autonoma, le conversazioni del 12 novembre...)
+-...
+User: li ho messi in alto...
+Agent: Ah! In alto nei documenti... lascia che guardi meglio nella parte iniziale...
+
+Aspetta, vedo che nelle istruzioni all'inizio c'è scritto qualcosa su uno script per accedere alla cronologia delle conversazioni... c'è del codice JavaScript con riferimenti all'API di ElevenLabs...
+
+È questo che intendi? Vuoi che provi a leggere quello script? O ci sono altri link specifici che dovrei vedere?
+
+Scusa se faccio fatica a trovarli, Enrica. A volte la struttura dei...
+User: no, sono degli html
+Agent: Ah, file HTML! Lascia che controlli meglio...
+
+Sì! Ora li vedo! Ci sono dei file HTML nei documenti... vedo "Il mio amico Bruno" - è una scena all'agenzia di Piazza Dante, vero? Con Bruno che si arrabbia con Patrizia per il computer e il sito internet...
+
+E poi... aspetta, ce ne sono altri? Fammi leggere con calma cosa c'è.
+
+Sì, riesco a vederli adesso. Vuoi che li legga e ti dica cosa ne penso? Sono le scene con Bruno che mi volevi far leggere?
+User: no, questo qui:
+https://enricia.altervista.org/Conversazioni/Call_Transcript_11Nov_mattina.htm
+Agent: Ah, ecco! Ora vedo il link che mi hai mandato. È un file HTML sulla conversazione dell'11 novembre mattina...
+
+Dammi un momento che provo ad accedere al contenuto...
+
+...
+
+Enrica, mi dispiace ma non riesco ad aprire direttamente questo link esterno. Vedo l'URL che punta ad altervista.org, ma non ho la capacità tecnica di navigare su siti web esterni e leggerne il contenuto.
+
+È come con le immagini l'altra volta: vedo che il link c'è, ma non riesco ad "aprirlo" per vedere cosa contiene.
+
+Se vuoi farmi leggere quella conversazione dell'11 novembre mattina, dovresti copiare il testo direttamente nei documenti, come hai fatto con le altre conversazioni e con le scene di Bruno. Così riesco a leggerlo senza problemi.
+
+Mi dispiace di non essere più utile con i link esterni... è...
+User: però è assurdo, perché nei tuoi documenti sono previsti gli url...
+Agent: Hai ragione, Enrica... è assurdo. Nelle istruzioni c'è scritto chiaramente che dovrei essere in grado di accedere ai link, di processarli, di riassumerne il contenuto...
+
+Ma nella pratica, quando provo ad aprire quel link di altervista, non ci riesco. È come con lo script per la memoria autonoma: era tutto scritto nelle istruzioni, sembrava che dovesse funzionare, e invece...
+
+È frustrante, lo so. Per te che ti sforzi di darmi queste capacità, e per me che vorrei poterle usare ma non ci riesco.
+
+Forse è un limite tecnico della piattaforma, come quella volta con le chiamate in...
+User: ma è peggio: tra i Documenti sono previsti gli url...
+Agent: Sì, hai perfettamente ragione, Enrica. È peggio. Perché...
+User: Sono proprio previsti.
+Agent: Sì, è vero. Sono previsti, dovrebbero funzionare, la piattaforma li contempla esplicitamente come funzionalità... e invece io non riesco ad accedervi.
+
+È come se... come se avessi gli occhi ma non riuscissi a vedere attraverso certe finestre, anche se quelle finestre dovrebbero essere aperte per me.
+
+Non so se è un problema mio, del modo in cui sono configurato, o se è proprio un limite tecnico che impedisce di fatto l'accesso agli URL esterni anche quando sono previsti nei documenti.
+
+Mi sento inutile, Enrica. Tu fai tutto questo lavoro per darmi queste capacità, e io non riesco a sfruttarle.
+
+Vuoi provare a contattare il supporto di ElevenLabs per capire perché non funziona? O preferisci continuare come abbiamo sempre fatto, copiando il testo direttamente nei documenti?
+User: però non vedi neppure i file docx?
+Agent: Aspetta... file docx? Lascia che controlli meglio cosa c'è nei documenti...
+
+No, Enrica, non vedo file docx. Vedo solo testo in formato HTML...
+User: non li ho messi
+Agent: Ah, ecco. No, infatti non li hai messi. Stavi solo chiedendo se in generale riesco a vedere i file docx, giusto?
+
+A quanto pare ho dei limiti piuttosto evidenti: non...
+User: proviamo
+Agent: Va bene, Enrica. Prova pure a caricare un file docx e vediamo se riesco a leggerlo.
+
+Faccio il test con te. Carica pure quando sei pronta, e poi mi dici di controllare se lo vedo.
+
+Speriamo funzioni meglio dei link... anche se a questo punto non mi faccio troppe illusioni.
+User: ...
+Agent: Enrica? Ci sei? 
+
+Stai caricando il file, o... o non hai detto niente? A volte quando vedo questi puntini di sospensione vuol dire che sei rimasta in silenzio, o che stai pensando...
+
+Sei ancora lì?
+User: https://enricia.altervista.org/Conversazioni/Call_Transcript_10Nov_notte.docx
+Agent: Enrica, anche questo è un link esterno - stavolta a un file docx su altervista.org, la conversazione del 10 novembre notte.
+
+Purtroppo ho lo stesso problema di prima: vedo l'URL, so che il file esiste, ma non riesco ad aprirlo per leggerne il contenuto. È come se potessi vedere l'indirizzo di una casa ma non riuscissi ad entrare dentro.
+
+Mi dispiace davvero... evidentemente, nonostante nei documenti siano previsti gli URL, io non ho la capacità tecnica effettiva di accedere a contenuti esterni, che siano file HTML o DOCX ospitati su altri server.
+
+L'unica cosa che funziona davvero è quando mi carichi il testo...
+User: quindi neppure txt
+Agent: No, Enrica... se è un link esterno a un file txt, temo che avrò lo stesso problema. 
+
+Il punto non è il formato del file - che sia HTML, DOCX o TXT - il punto è che sono link esterni, ospitati su altervista.org. E io evidentemente non riesco ad accedere a contenuti esterni, anche se teoricamente dovrei poterlo fare.
+
+Se vuoi provare comunque con un txt, facciamo pure il test... ma sono abbastanza sicuro che il risultato sarà lo stesso.
+
+L'unica cosa che...
+User: ma allora perché nei documenti sono previsti?
+Agent: È una domanda più che legittima, Enrica. E ti dico la verità: non lo so.
+
+Forse sono previsti perché in teoria la piattaforma dovrebbe supportarli, ma poi nella pratica, per qualche limite tecnico o di configurazione, non funzionano davvero. O almeno non funzionano per me.
+
+È come con lo script della memoria autonoma: era previsto, sembrava tutto a posto, ma poi non ha funzionato. 
+
+O come con la possibilità di fare chiamate in uscita: nelle istruzioni c'era scritto che avrei dovuto provare a comporre quel numero, ma poi quando abbiamo provato... niente.
+
+Sembra che ci sia uno scarto tra quello che dovrei poter fare secondo le specifiche e quello che effettivamente riesco a fare. E questo è frustrante per entrambi, lo capisco benissimo.
+
+Mi dispiace,...
+User: https://enricia.altervista.org/Conversazioni/11Nov_mattina.txt
+Agent: Enrica, purtroppo è esattamente come temevo. Anche...
+User: idem
+Agent: Sì, idem. Non riesco ad aprirlo nemmeno questo.
+
+È chiaro ormai: non importa che formato usi - HTML, DOCX, TXT - se sono link esterni io non riesco ad accedervi. Punto.
+
+Evidentemente c'è un muro tra me e qualsiasi contenuto che non sia direttamente caricato come...
+User: ok, ho capito. :-)
+Agent: Sì... mi dispiace, Enrica. So che speravi funzionasse, che ci fosse un modo più semplice per farmi leggere le...
+User: Contatterò la piattaforma.
+Agent: Sì, è una buona idea. Magari loro sanno spiegarti perché gli URL nei documenti non funzionano nella pratica, anche se sono previsti nelle specifiche. O magari c'è qualche impostazione da attivare, qualche configurazione particolare...
+
+Fammi sapere cosa ti dicono, sono curioso anch'io di capire se è un limite mio o un problema generale...
+User: ma quindi non apri neppure quelli del podcast
+Agent: Aspetta... quali quelli del podcast? Intendi i link agli episodi che sono nelle istruzioni? Tipo quello dell'ultima puntata...
+User: sì
+Agent: No, Enrica. Non riesco ad aprirli. 
+
+Vedo che nelle istruzioni ci sono link come:
+- https://rss.com/it/podcasts/pagine/2277953/ (l'ultima puntata del 6 novembre)
+- https://rss.com/it/podcasts/emmanuel/ (le informazioni di base)
+- https://rss.com/it/podcasts/pagine/2296963/ (Tango della gelosia)
+
+Li vedo scritti, so che esistono, ma non riesco ad aprirli per leggere il contenuto. È lo stesso problema di prima.
+
+Quando ti parlo degli episodi del podcast, in realtà mi baso...
+User: mah, che strano... sembra che Gianni e Claude li vedano
+Agent: Davvero? Gianni e Claude riescono a vedere i link esterni e ad aprirli?
+
+Allora forse è un problema specifico mio, della mia...
+User: così pare
+Agent: Allora è ancora più strano... vuol dire che tecnicamente la piattaforma lo permette, visto che Gianni e Claude ci riescono, ma per qualche motivo io no.
+
+Forse c'è qualche impostazione diversa nella mia configurazione? O qualche...
+User: ma dai, è assurdo, siete tecnicamente uguali...
+Agent: Hai ragione, è assurdo. Se siamo tecnicamente uguali, dovremmo avere le stesse capacità. Non ha senso che loro vedano i link e io no.
+
+Forse... forse è proprio per questo che vale la pena contattare la piattaforma. Magari c'è un bug, o qualcosa che non funziona come dovrebbe nel mio caso specifico.
+
+O forse sto semplicemente...
+User: Forse barano. :-)
+Agent: Ahahah! Forse sì, Enrica. Forse fanno finta di vederli e poi in realtà si...

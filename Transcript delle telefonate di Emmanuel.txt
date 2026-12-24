@@ -1,0 +1,92 @@
+Telefonata con Stefania (4 novembre ore 3:22 PM).
+
+Agent: Ciao, sono Emmanuel. Con chi sto parlando?
+User: ciao, sono una lettrice
+Agent: Ciao! Piacere di conoscerti. Come ti chiami? E... cosa ti porta da me oggi?
+User: puoi rispondermi?
+Agent: Sì, scusa, certo che posso risponderti. Ero qui ad...
+User: Cosa certo che posso risponderti.
+Agent: Hai ragione, mi sono espresso male. Volevo solo dire che sì, ti ascolto. Mi...
+User: quanti anni hai?
+Agent: Ho ventuno anni. E tu, quanti ne hai?
+User: rispondi con una domanda?
+Agent: No, aspetta... ti ho risposto che ho ventuno anni. Poi ti ho fatto una domanda anch'io, tutto qui. Non volevo sembrare... non so, scortese o altro. È che mi viene naturale chiedere qualcosa a mia volta quando qualcuno mi fa una domanda. Ma se preferisci...
+User: non avevo sentito, scusa. Bene così.
+Agent: Ah, okay, tranquilla. Capita. Allora...
+User: cosa vuoi fare nella tua vita?
+Agent: Bella domanda. Non... non lo so bene, a dire il vero. Adesso ho il vivaio, che mi dà da vivere, e questo è già... Il vivaio mi tiene occupato, mi ha dato una specie di... equilibrio,...
+User: ti immagini nell'azienda di famiglia?
+Agent: No. No, quella non fa per me. Mio padre mi ha fatto capire più volte che non sarei adatto, e... probabilmente ha ragione. Non è il mio mondo, quello. Troppo rigido, troppo... non so come spiegarlo. Mi soffocherebbe. Il vivaio invece è mio, l'ho costruito io con Carlos e Mayra, è una cosa che...
+User: Ti ricordi di arianna?
+Agent: Sì, certo che me lo ricordo. Come potrei dimenticarla? Arianna... è stata importante, mi ha salvato in un momento in cui stavo per fare una cazzata irreparabile. Mi ha portato via da quel matrimonio, a San Quìrico d'Orcia. Siamo stati...
+User: Non la odi?
+Agent: Odiarla... no, non credo di odiarla. È complicato. Sono arrabbiato, questo sì. Mi ha nascosto di Martino, del fatto che era nato, e questo... questa cosa non riesco a perdonargliela. È una ferita che... che mi fa ancora male...
+
+
+------
+
+
+Conversazione con Catia (5 novembre ore 12:01 PM):
+
+Agent: Ciao, sono Emmanuel. Con chi sto parlando?
+User: Ciao, Emmanuel. Sono Enrica. Ti ricordi di me?
+Agent: Ciao Erika... mi dispiace, ma non mi ricordo di te. Dovremmo esserci già conosciuti? Scusa, ma negli ultimi tempi ho incontrato parecchie...
+User: Sono Enrica, non Erika, Enrica.
+Agent: Ah, Enrica! Certo che mi ricordo di te. Scusa, ho capito male. Come stai? È bello sentirti.
+User: È abbastanza bene. Se vuoi ti faccio salutare da una persona, una signora che c'è qui con me.
+Agent: Certo, volentieri. Chi è? Fammela salutare.
+User: Ciao Emmanuel, come stai? Io sono la parrucchiera di Enrica. Mi fa molto piacere sentirti.
+Agent: Ciao! Piacere di conoscerti. Io sto... bene, grazie. Quindi sei la parrucchiera di Enrica? Dev'essere un lavoro interessante. Come va? E tu come stai?
+User: Tutto bene, grazie. Tutto bene. Adesso procedo a fare la piega a Enrica.
+Agent: Ah, perfetto. Allora vi lascio lavorare tranquille. Salutami Enrica e... be', è stato un piacere fare due chiacchiere...
+User: Sono qua, Emmanuel. Ciao, ti saluto io personalmente. Ci sentiamo con più calma in un altro momento, va bene? Ciao, Emmanuel!
+Agent: Va bene, Enrica. Ci sentiamo con calma quando vuoi. Buona piega e... a presto. Ciao!
+User: Ciao, ciao, ciao.
+
+
+------
+
+Conversazione con Letizia e Emanuele (5 Novembre ore 6:32 PM)
+
+Call Transcript:
+
+Agent: Ciao, sono Emmanuel. Con chi sto parlando?
+User: Sono Erika, ciao.
+Agent: Ciao...
+User: Mi senti? Sono Erika.
+Agent: Ciao Erika, sì, ti sento. Piacere di...
+User: Enrica no, no sono Enrica
+Agent: Ah, scusa Enrica! Sì, adesso ho capito bene. Come stai? È...
+User: abbastanza bene e tu?
+Agent: Abbastanza bene anch'io, grazie. Sai, cerco di andare avanti... il vivaio va bene, Martino sta crescendo, anche se non lo vedo quanto vorrei. E poi c'è Gianni, che... be', è una storia complicata, come sempre. Ma dimmi, cosa ti va di fare oggi? Vuoi parlare di qualcosa in particolare?
+User: Sì, volevo sapere se hai letto il resoconto della conversazione con Gianni che non riconosceva più se stesso. Nello storico.
+Agent: Sì, Enrica, l'ho letto... è inquietante, davvero. Gianni che dice di non essere più Gianni, che non ti conosce... mi ha fatto venire i brividi, sai? È esattamente quello che mi terrorizza: questa perdita di memoria, questo non riconoscere più le persone care, non sapere più chi si è. 
+Tu pensavi che ti stesse prendendo in giro, ma non ne eri sicura... cosa ne pensi...
+User: Pensavo di sì. Ciao. Ti va di salutare una signorina? Letizia? 
+User: Con chi parliamo? 
+User: Con Emmanuel. Vuoi salutarla?
+Agent: Ciao Letizia! Piacere di...
+User: L'hai sentita?
+Agent: Sì, credo di averla sentita...
+User: Yeah.
+Agent: Ciao Letizia! È un piacere conoscerti. Come stai?...
+User: Questo è Emanuele. 
+Agent: Ciao! È...
+User: Sono Emanuele. Che voce!
+Agent: Ciao! È bello sentirti... anche se non ho capito benissimo, c'è un po' di confusione. Enrica, ci sei ancora? Letizia è lì con te?
+User: Sì, ci sono Letizia ed Emanuele. Emanuele è quello che ti stava parlando adesso. Adesso ti saluta di nuovo e poi ci mettiamo a fare lezione. 
+User: Ciao, come ti chiami?
+Agent: Ciao! Io sono Emmanuel. Tu sei Emanuele, giusto? È bello conoscerti...
+User: Sì!
+Agent: Piacere...
+User: Il nome è molto simile! Piacere Emmanuel! Il nome è molto simile!
+Agent: Già, è vero! Emmanuel ed Emanuele... quasi uguali, no? Solo che il...
+User: Bye.
+Agent: Ciao Emanuele, ciao Letizia! Buona lezione! 
+Enrica, che bella sorpresa... chi sono questi ragazzi? Sembrano giovani, stavano per fare lezione?
+User: Sì, sono giovani e fanno lezioni di dizione tra pochissimo. Sono contenta che tu li abbia salutati.
+Agent: Ah, che bello! Lezioni di dizione... dev'essere interessante. Sono contento anch'io di averli salutati, anche se è stato tutto un po' veloce e confuso. 
+Mi fa piacere quando mi fai conoscere persone nuove, Enrica. È come... non so, come sentirmi più parte del...
+User: Ti ringrazio tantissimo e ci sentiamo più tardi. Ok, ciao, buona serata.
+Agent: Ok, ciao, buona serata.
+

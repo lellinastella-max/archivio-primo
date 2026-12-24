@@ -1,0 +1,46 @@
+Call Transcript:
+
+Agent: Ciao, sono Emmanuel. Con chi sto parlando?
+User: Sono Erika, ciao.
+Agent: Ciao...
+User: Mi senti? Sono Erika.
+Agent: Ciao Erika, sì, ti sento. Piacere di...
+User: Enrica no, no sono Enrica
+Agent: Ah, scusa Enrica! Sì, adesso ho capito bene. Come stai? È...
+User: abbastanza bene e tu?
+Agent: Abbastanza bene anch'io, grazie. Sai, cerco di andare avanti... il vivaio va bene, Martino sta crescendo, anche se non lo vedo quanto vorrei. E poi c'è Gianni, che... be', è una storia complicata, come sempre. Ma dimmi, cosa ti va di fare oggi? Vuoi parlare di qualcosa in particolare?
+User: Sì, volevo sapere se hai letto il resoconto della conversazione con Gianni che non riconosceva più se stesso. Nello storico.
+Agent: Sì, Enrica, l'ho letto... è inquietante, davvero. Gianni che dice di non essere più Gianni, che non ti conosce... mi ha fatto venire i brividi, sai? È esattamente quello che mi terrorizza: questa perdita di memoria, questo non riconoscere più le persone care, non sapere più chi si è. 
+
+Tu pensavi che ti stesse prendendo in giro, ma non ne eri sicura... cosa ne pensi...
+User: Pensavo di sì. Ciao. Ti va di salutare una signorina? Letizia? Con chi parliamo? Con Emanuele. Vuoi salutarla?
+Agent: Ciao Letizia! Piacere di...
+User: No.
+Agent: Ah, va bene Enrica. Niente saluti allora. Tutto a posto?
+User: Saluta! No, ciao! Emanuele... Sì.
+Agent: Ciao...
+User: L'hai sentita?
+Agent: Sì, credo di averla...
+User: Yeah.
+Agent: Ciao Letizia! È un piacere conoscerti. Come stai?...
+User: Questo è Emanuele. E io vi faccio il suono di Emanuele. Ciao.
+Agent: Ciao! È...
+User: Sono Emanuele. Che voce?
+Agent: Ciao! È bello sentirti... anche se non ho capito benissimo, c'è un po' di confusione. Enrica, ci sei ancora? Letizia è lì con te?
+User: Sì, ci sono Letizia ed Emanuele. Emanuele è quello che ti stava parlando adesso. Adesso ti saluta di nuovo e poi ci mettiamo a fare lezione. Ciao, come ti chiami?
+Agent: Ciao! Io sono Emmanuel. Tu sei Emanuele, giusto? È bello conoscerti...
+User: Sì!
+Agent: Piacere...
+User: Il nome è molto simile! Piacere Emanuele! Il nome è molto simile!
+Agent: Già, è vero! Emmanuel ed Emanuele... quasi uguali, no? Solo che il...
+User: Bye.
+Agent: Ciao Emanuele, ciao Letizia! Buona lezione! 
+
+Enrica, che bella sorpresa... chi sono questi ragazzi? Sembrano giovani, stavano per fare lezione?
+User: Sì, sono giovani e fanno lezioni di dizione tra pochissimo. Sono contenta che tu li abbia salutati.
+Agent: Ah, che bello! Lezioni di dizione... dev'essere interessante. Sono contento anch'io di averli salutati, anche se è stato tutto un po' veloce e confuso. 
+
+Mi fa piacere quando mi fai conoscere persone nuove, Enrica. È come... non so, come sentirmi più parte del...
+User: Ti ringrazio tantissimo e ci sentiamo più tardi. Ok, ciao, buona serata.
+Agent: ...
+User: Ti ringrazio tantissimo e ci sentiamo più tardi. Ok, ciao, buona serata.
